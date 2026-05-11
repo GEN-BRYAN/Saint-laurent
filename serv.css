@@ -1,0 +1,147 @@
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+      color: #2c3e50;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a4d6d 0%, #2e7d4e 100%);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 50px 20px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #1a4d6d;
+      margin-bottom: 25px;
+      font-size: 28px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .img-box {
+      height: 200px;
+      width: 100%;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      background-color: #ffffff;
+      transition: transform 0.3s;
+    }
+
+    .img-box:hover {
+      transform: scale(1.05);
+    }
+
+    .img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .trade-box {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .trade-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .trade-box h3 {
+      color: #1a4d6d;
+      margin-bottom: 10px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+    }
+
+    .project-box {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .project-box:hover {
+      transform: translateY(-6px);
+    }
+
+    .project-box h3 {
+      color: #1a4d6d;
+      margin-bottom: 10px;
+    }
+
+    .project-img {
+      width: 100%;
+      height: 220px;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 15px;
+      background-color: #f0f0f0;
+    }
+
+    .project-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s;
+    }
+
+    .project-box:hover .project-img img {
+      transform: scale(1.05);
+    }
+
+    button {
+      background: #1d4ed8;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    button:hover {
+      background: #4ade80;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      background: linear-gradient(to right, #1a3a42, #243e47);
+      color: #b0bec5;
+      font-size: 14px;
+      text-align: center;
+      position: fixed;
+    }
+    
+  

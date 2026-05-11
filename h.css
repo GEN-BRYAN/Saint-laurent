@@ -1,0 +1,126 @@
+  body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+      color: #2c3e50;
+      background-image: url(gate.jpg);
+      background-repeat:no-repeat;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(to right, #1a4d6d, #2a5f7f);
+      padding: 15px 30px;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    nav .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      color: #e0e7ff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #4ade80;
+      font-size: 16px;
+    }
+    header {
+      background: linear-gradient(135deg, #1a4d6d 0%, #2e7d4e 100%);
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 20px;
+      opacity: 0.95;
+    }
+    section.intro {
+      max-width: 1000px;
+      margin: auto;
+      padding: 50px 20px;
+      text-align: center;
+      background: white;
+      margin: 30px auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    section.intro h2 {
+      color: #1a4d6d;
+      font-size: 32px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    section.intro p {
+      font-size: 18px;
+      line-height: 1.7;
+      color: #555;
+    }
+
+    button,
+    input[type="submit"] {
+      background: #1d4ed8;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 24px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    button:hover,
+    input[type="submit"]:hover {
+      background: #4ade80;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      background: linear-gradient(to right, #1a3a42, #243e47);
+      color: #b0bec5;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      bottom: 100%;
+      position: relative;
+      left: 0;
+      right: 0;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+
+  

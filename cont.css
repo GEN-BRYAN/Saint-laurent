@@ -1,0 +1,138 @@
+ 
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+      color: #2c3e50;
+      line-height: 1.6;
+    }
+
+    nav {
+      background: linear-gradient(to right, #1a4d6d, #2a5f7f);
+      padding: 10px 20px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav li {
+      margin: 0 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #4ade80;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a4d6d 0%, #2e7d4e 100%);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 50px 20px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #1a4d6d;
+      margin-bottom: 25px;
+      font-size: 28px;
+    }
+
+    form {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      display: grid;
+      grid-gap: 20px;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    form button {
+      padding: 12px;
+      border: none;
+      background: #1d4ed8;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    form button:hover {
+      background: #4ade80;
+      transform: translateY(-2px);
+    }
+
+    .contact-info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .info-box {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    .info-box h3 {
+      color: #1a4d6d;
+      margin-bottom: 10px;
+    }
+
+    .map-box {
+      padding: 0 !important;
+      overflow: hidden;
+    }
+
+    .map-box h3 {
+      padding: 20px 20px 0 20px;
+      margin: 0;
+    }
+
+    .map-box iframe {
+      margin-top: 15px;
+    }
+
+    footer {
+      background: linear-gradient(to right, #1a3a42, #243e47);
+      color: #b0bec5;
+      font-size: 14px;
+      margin-top: 50px;
+      text-align: center;
+    }
+  
