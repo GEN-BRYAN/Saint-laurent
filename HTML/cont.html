@@ -4,16 +4,14 @@
   <meta charset="UTF-8">
   <title>Contact Us | Saint Laurent Gaseke TSS</title>
 
-<link rel="stylesheet" href="cont.css">
+<link rel="stylesheet" href="../CSS/cont.css">
 </head>
 <body>
-
-  
   <header>
     <h1>Contact Us</h1>
     <p>We are here to answer your questions and guide students</p>
   </header>
-
+<br>
  
   <section>
     <h2>Send Us a Message</h2>
@@ -27,7 +25,7 @@
     </form>
   </section>
 
-  
+  <br>
   <section>
     <h2>Our Contact Information</h2>
 
@@ -54,8 +52,8 @@
     </div>
   </section>
 
- <center> For more information about TVET schools go to <a href="https://ww.mineduc.gov.rw">MINEDIC</a> or <a href="https://www.rtb.gov.rw">RTB</a></center>
- <marquee behavior="bold" direction="right"><form action="index.html"><center><button>Return</button></form></center></marquee>
+ <center> For more information about TVET schools go to <a href="https://ww.mineduc.gov.rw">MINEDIC</a> or <a href="https://www.rtb.gov.rw">RTB</a></center><br><br>
+ <center><buttonn class="my-button" id="my-button">Return</button></center>
   <footer>
     © 2026 Saint Laurent Gaseke TSS – Rwanda. All Rights Reserved.
   </footer>
@@ -90,15 +88,20 @@
     document.addEventListener('DOMContentLoaded', function() {
       var nav = document.createElement('nav');
       nav.innerHTML = '<ul>' +
-        '<li><a href="home.html">Home</a></li>' +
+        '<li><a href="index.html">Home</a></li>' +
         '<li><a href="aboutus.html">About Us</a></li>' +
         '<li><a href="serv.html">Services</a></li>' +
         '<li><a href="project.html">Projects</a></li>' +
         '<li><a href="cont.html">Contact</a></li>' +
-        '<li><a href="gallery/">Gallery</a></li>' +
+        '<li><a href="serv.html">Gallery</a></li>' +
         '<li><a href="login.html">Login</a></li>' +
         '</ul>';
       document.body.insertBefore(nav, document.body.firstChild);
+    });
+
+    const button = document.getElementById("my-button");
+    button.addEventListener("mouseover", function() {
+      window.location.href = "index.html";
     });
   </script>
 

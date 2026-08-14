@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<style>
+.box{
+       background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            color: antiquewhite;
+            margin: 200px;
+            margin-left: 450px;
+            margin-bottom: 20px;
+        
+}
+.box:hover{
+    transition: 0.5s;
+    transform: scale(1.1);
+    color: black;
+}
+button{
+    
+            background-color: #fff;
+            color: #667eea;
+            border: none;
+            padding: 15px 30px;
+            margin: 10px;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100px;
+        
+}
+label{
+    font-size: 20px;
+}
+button:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+   background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+input{
+                color: #667eea;
+            border: none;
+            padding: 15px 30px;
+            margin: 10px;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 300px;
+}
+</style>
+<body>
+    <form action="">
+  <div class="box">
+    <label for="Firstname">Firstname:</label><br>
+    <input type="text" id="firstname" placeholder="Enter your name"><br>
+    <label for="Secondname">Lastname:</label><br>
+    <input type="secondname" id="lastname" placeholder="Enter your lastname"><br>
+    <button onclick="register()">Next</button>
+    </div>
+    </form>
+    <script>
+      function register(){
+       let firstname = document.getElementById("firstname").value;
+       let lastname = document.getElementById("lastname").value;
+       if(firstname != "" && lastname != ""){
+        window.location.href= "student-regislation2.html";
+       } else {
+        alert("First fill out these");
+       }
+      }        
+    </script>
+</body>
+</html>

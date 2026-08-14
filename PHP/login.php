@@ -54,8 +54,8 @@
 <body>
     <div class="box">
         <h2>Login as</h2>
-        <a href="index.html"><button>Student</button></a><br>
-        <a href="aboutus.html"><button>Visitor</button></a><br>
+        <a href="stude_log.html"><button>Student</button></a><br>
+        <a href="index.html"><button>Visitor</button></a><br>
         <a href="project.html"><button>Headmaster</button></a>
     </div>
 </body>

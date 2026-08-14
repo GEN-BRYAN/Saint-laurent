@@ -3,12 +3,12 @@
       margin: 0;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
-      color: #2c3e50;
+      color: #12181f;
       line-height: 1.6;
     }
 
     nav {
-      background: linear-gradient(to right, #1a4d6d, #2a5f7f);
+      background: linear-gradient(to right, #0312a0, #56048d);
       padding: 10px 20px;
     }
 
@@ -36,7 +36,7 @@
     }
 
     header {
-      background: linear-gradient(135deg, #1a4d6d 0%, #2e7d4e 100%);
+      background: linear-gradient(to right, #56048d, #0312a0);
       color: white;
       padding: 50px 20px;
       text-align: center;
@@ -51,28 +51,31 @@
       max-width: 1000px;
       margin: auto;
       padding: 50px 20px;
-      background: white;
+      background:  linear-gradient(to right, #0312a0, #56048d);
       border-radius: 12px;
       box-shadow: 0 4px 18px rgba(0,0,0,0.08);
     }
 
     h2 {
-      color: #1a4d6d;
+      color: #edeff0;
       margin-bottom: 25px;
       font-size: 28px;
+      padding-left:300px;
     }
 
     form {
-      background: #ffffff;
-      padding: 30px;
+      background:  linear-gradient(to right, #0312a0, #56048d);
+      padding: 60px;
       border-radius: 12px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.08);
       display: grid;
       grid-gap: 20px;
+      padding-left:150px;
     }
 
     form input, form textarea {
-      width: 100%;
+      position: center;
+      width: 700px;
       padding: 12px;
       border: 1px solid #d1d5db;
       border-radius: 8px;
@@ -85,13 +88,15 @@
       background: #1d4ed8;
       color: white;
       font-size: 16px;
-      cursor: pointer;
+      cursor: hand;
       border-radius: 8px;
       transition: background 0.3s, transform 0.3s;
+      width:600px;
+
     }
 
     form button:hover {
-      background: #4ade80;
+      background: #460ea1;
       transform: translateY(-2px);
     }
 
@@ -103,20 +108,21 @@
     }
 
     .info-box {
-      background: white;
+      background:  linear-gradient(to right, #0312a0, #56048d);
       padding: 20px;
       border-radius: 12px;
       box-shadow: 0 4px 12px rgba(0,0,0,0.08);
     }
 
     .info-box h3 {
-      color: #1a4d6d;
+      color: #dfe5e9;
       margin-bottom: 10px;
     }
 
     .map-box {
       padding: 0 !important;
       overflow: hidden;
+      width:700px;
     }
 
     .map-box h3 {
@@ -126,10 +132,25 @@
 
     .map-box iframe {
       margin-top: 15px;
+      padding:1px;
     }
+    .my-button{
+      background-color: #1d4ed8;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.3s;
+    }
+    .my-button:hover{
+       background: #8608c0;
+      transform: translateY(-2px);
+    }
+    
 
     footer {
-      background: linear-gradient(to right, #1a3a42, #243e47);
+      background:  linear-gradient(to right, #0312a0, #56048d);
       color: #b0bec5;
       font-size: 14px;
       margin-top: 50px;

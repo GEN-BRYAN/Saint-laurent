@@ -1,7 +1,7 @@
   body {
       margin: 0;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+      background: linear-gradient(to bottom, #f8f9fa, #850bf7);
       color: #2c3e50;
       background-image: url(gate.jpg);
       background-repeat:no-repeat;
@@ -10,7 +10,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: linear-gradient(to right, #1a4d6d, #2a5f7f);
+      background: linear-gradient(to right, #0312a0, #56048d);
       padding: 15px 30px;
       color: white;
       position: sticky;
@@ -46,7 +46,7 @@
       font-size: 16px;
     }
     header {
-      background-image: url(gate.jpg);
+      background-image: url(../GALLERY/gate.jpg);
       background-size: cover;
       background-repeat: no-repeat;
       color: white;
@@ -102,12 +102,12 @@
 
     button:hover,
     input[type="submit"]:hover {
-      background: #4ade80;
+      background: #7309ca;
       transform: translateY(-2px);
     }
 
     footer {
-      background: linear-gradient(to right, #1a3a42, #243e47);
+      background: linear-gradient(to right, #56048d, #0312a0);
       color: #b0bec5;
       text-align: center;
       padding: 20px;
@@ -116,6 +116,8 @@
       position: relative;
       left: 0;
       right: 0;
+      text-align: center;
+      display: flex;
     }
 
     @media (max-width: 768px) {

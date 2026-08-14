@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+</head>
+<style>
+.box{
+       background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            color: antiquewhite;
+            margin: 200px;
+            margin-left: 450px;
+            margin-bottom: 20px;
+            
+        
+}
+.box:hover{
+    transition: 2.5s;
+    transform: scale(1.1);
+    color: black;
+}
+button{
+    
+            background-color: #fff;
+            color: #667eea;
+            border: none;
+            padding: 15px 30px;
+            margin: 10px;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100px;
+            transform: rotate(90degrees);
+        
+}
+label{
+    font-size: 20px;
+}
+button:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+   background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+input{
+                color: #667eea;
+            border: none;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: roading;
+            transition: all 0.3s ease;
+            width: 300px;
+}
+</style>
+<body>
+    <h1 id="demo"></h1>
+    <div class="box">
+        <form action="student_register.php" method="POST"></form>
+        <h1>Enter your credentials.</h1><br>
+        <label for="username">Username/Email:</label><br>
+    <input type="text " id="username" required placeholder="Enter your username"><br>
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" required placeholder="Enter your password"><br>
+    <button type="submit" onclick="check()">login</button><br>
+
+        Forgot password?
+        Don't have an account?<a href="student_register.html">Signup here</a>
+        
+    </div>
+    <script>
+        function check(){
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+            if(username === "student" && password === "12345"){
+                window.location.href= "index.html";
+            }else{
+                alert("Incorrect credentials");
+            }
+        };
+    </script>
+</body>
+</html>

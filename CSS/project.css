@@ -3,12 +3,12 @@
       margin: 0;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
-      color: #2c3e50;
+      color: #e9eef3;
       line-height: 1.6;
     }
 
     header {
-      background: linear-gradient(135deg, #1a4d6d 0%, #2e7d4e 100%);
+      background: linear-gradient(to right, #0312a0, #490c72);
       color: white;
       padding: 50px 20px;
       text-align: center;
@@ -23,13 +23,13 @@
       max-width: 1100px;
       margin: auto;
       padding: 50px 20px;
-      background: white;
+      background: linear-gradient(to right, #490c72, #0312a0);
       border-radius: 12px;
       box-shadow: 0 4px 18px rgba(0,0,0,0.08);
     }
 
     h2 {
-      color: #1a4d6d;
+      color: #ecf0f3;
       margin-bottom: 25px;
       font-size: 28px;
     }
@@ -41,7 +41,7 @@
     }
 
     .service-box {
-      background: white;
+      background: linear-gradient(to right, #0312a0, #490c72);
       padding: 25px;
       border-radius: 12px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.08);
@@ -53,7 +53,7 @@
     }
 
     .service-box h3 {
-      color: #1a4d6d;
+      color: #f0f2f3;
       margin-bottom: 10px;
     }
 
@@ -68,12 +68,12 @@
     }
 
     button:hover {
-      background: #4ade80;
+      background: #96085b;
       transform: translateY(-2px);
     }
 
     footer {
-      background: linear-gradient(to right, #1a3a42, #243e47);
+      background: linear-gradient(to right, #0312a0, #490c72);
       color: #b0bec5;
       text-align: center;
       padding: 20px;

@@ -9,13 +9,13 @@
       flex-direction: column;
       min-height: 100vh;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
-      color: #2c3e50;
+      background: linear-gradient(to bottom, #0e1414, #d8d8df);
+      color: #020911;
       line-height: 1.6;
     }
 
     header {
-      background: linear-gradient(135deg, #1a4d6d 0%, #2e7d4e 100%);
+      background: linear-gradient(to right, #0312a0, #56048d);
       color: white;
       padding: 50px 20px;
       text-align: center;
@@ -30,20 +30,20 @@
       padding: 50px 20px;
       max-width: 1100px;
       margin: auto;
-      background: white;
+      background: linear-gradient(to right, #56048d, #0312a0);
       border-radius: 12px;
       box-shadow: 0 4px 18px rgba(0,0,0,0.08);
     }
 
     h2 {
-      color: #1a4d6d;
+      color: #f1f3f5;
       margin-bottom: 20px;
       font-size: 28px;
     }
 
     .about p {
       font-size: 17px;
-      color: #455a64;
+      color: #f5f7f8;
     }
 
     .trades {
@@ -54,8 +54,8 @@
     }
 
     .trade-box {
-      background: white;
-      padding: 25px;
+      background: linear-gradient(to right, #0312a0, #56048d);
+      padding: 5px 30px;
       border-radius: 12px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.08);
       transition: transform 0.3s;
@@ -63,33 +63,48 @@
 
     .trade-box:hover {
       transform: translateY(-5px);
+      background-color: linear-gradient(to right, #afdd08, #11e940);
     }
 
     .trade-box h3 {
-      color: #1a4d6d;
+      color: #f9fafa;
       margin-bottom: 10px;
     }
-
+    .trade-box p {
+      color: white;
+    }
     .vision {
-      background: #f8fafc;
-      color: #2c3e50;
+      background: linear-gradient(to right, #0312a0, #56048d);
+      color: #f2f4f7;
       border-radius: 12px;
       padding: 40px;
       box-shadow: inset 0 0 0 1px rgba(26, 77, 109, 0.08);
     }
 
     .vision h2 {
-      color: #1a4d6d;
+      color: #f2f1f7;
     }
 
     .vision ul {
       margin-top: 15px;
       padding-left: 20px;
-      color: #455a64;
+      color: #f9f9fa;
     }
-
+    .vision:hover{
+      transform: translateY(-5px);
+      transition: 0.5s;
+    }
+    .intro{
+      color: white;
+      background: linear-gradient(to right, #0312a0, #56048d);
+    }
+    .intro p {
+      margin-top: 15px;
+      padding-left: 2px;
+      color: #f9f9fa;
+    }
     footer {
-      background: linear-gradient(to right, #1a3a42, #243e47);
+      background: linear-gradient(to right, #0312a0, #56048d);
       color: #b0bec5;
       text-align: center;
       padding: 20px;
@@ -117,6 +132,6 @@
     }
 
     button:hover {
-      background: #4ade80;
+      background: #8608c0;
       transform: translateY(-2px);
     }

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <title>Gallery & Projects | Our School</title>
 
- <link rel="stylesheet" href="serv.css">
+ <link rel="stylesheet" href="../CSS/serv.css">
 </head>
 <body>
 
@@ -21,39 +21,41 @@
         <h3>SOD</h3>
         <p>Software Development & Design</p>
         <div class="gallery">
-          <div class="img-box"><img src="sod.jpg" alt="SOD Training"></div>
-          <div class="img-box"><img src="sod1.jpg" alt="SOD Training 2"></div>
+          <div class="img-box"><img src="../GALLERY/st.jpg" alt="SOD Training"></div>
+          <div class="img-box"><img src="../GALLERY/sod1.jpg" alt="SOD Training 2"></div>
         </div>
       </div>
-
+<br>
       <div class="trade-box">
         <h3>BDC</h3>
         <p>Building & Construction</p>
         <div class="gallery">
-          <div class="img-box"><img src="bdc.jpg" alt="BDC Training"></div>
+          <div class="img-box"><img src="../GALLERY/bdc.jpg" alt="BDC Training"></div>
+          <div class="img-box"><img src="../GALLERY/images (3).jpg" alt="BDC Training"></div>
         </div>
       </div>
-
+<br>
       <div class="trade-box">
         <h3>ETE</h3>
         <p>Electrical Technology & Equipment</p>
         <div class="gallery">
-          <div class="img-box"><img src="ele.jpg" alt="ETE Training"></div>
+          <div class="img-box"><img src="../GALLERY/stl.jpg" alt="ETE Training"></div>
+          <div class="img-box"><img src="../GALLERY/images (1).jpg" alt="ETE Training"></div>
         </div>
       </div>
-
+<br>
       <div class="trade-box">
         <h3>ELT</h3>
         <p>Electronics & Technology</p>
         <div class="gallery">
-          <div class="img-box"><img src="elt.jpg" alt="ELT Training"></div>
-          <div class="img-box"><img src="elt1.jpg" alt="ELT Training 2"></div>
+          <div class="img-box"><img src="../GALLERY/elt.jpg" alt="ELT Training"></div>
+          <div class="img-box"><img src="../GALLERY/images (2).jpg" alt="ELT Training 2"></div>
         </div>
       </div>
     </div>
   </section>
 
-  
+  <br>
   <section>
     <h2>Student Projects by Trade</h2>
 
@@ -61,31 +63,32 @@
 
       <div class="project-box">
         <h3>SOD Projects</h3>
-        <div class="project-img"><img src="sod5.jpg" alt="SOD Projects"></div>
+        <div class="project-img"><img src="../GALLERY/sod5.jpg" alt="SOD Projects"></div>
         <p>
           Learners develop software applications, websites, and programming projects
         </p>
       </div>
-
+<br>
       <div class="project-box">
         <h3>BDC Projects</h3>
-        <div class="project-img"><img src="download (6).jpg" alt="BDC Projects"></div>
+        <div class="project-img"><img src="../GALLERY/download (6).jpg" alt="BDC Projects">
+        </div>
         <p>
           Learners engage in construction projects, carpentry, masonry, plumbing, and electrical work to apply their building skills.
         </p>
       </div>
-
+<br>
       <div class="project-box">
         <h3>ETE Projects</h3>
-        <div class="project-img"><img src="download (7).jpg" alt="ETE Projects"></div>
+        <div class="project-img"><img src="../GALLERY/download (7).jpg" alt="ETE Projects"></div>
         <p>
           Learners work on hands-on electrical wiring, circuit design, electronics repair,    
         </p>
       </div>
-
+<br>
       <div class="project-box">
         <h3>ELT Projects</h3>
-        <div class="project-img"><img src="download (8).jpg" alt="ELT Projects"></div>
+        <div class="project-img"><img src="../GALLERY/download (8).jpg" alt="ELT Projects"></div>
         <p>
           Learners create electronic devices, troubleshoot circuits, and work on technology projects to apply their electronics skills.
         </p>
@@ -93,10 +96,18 @@
 
     </div>
   </section>
+  <br>
 
-  <form action="index.html"><center><button>Return</button></form></center>
+  <center><button id="my-button">Return</button></center>
+  <br>
+  <script>
+    const button = document.getElementById("my-button");
+    button.addEventListener("click", function(){
+      window.location.href = "index.html";
+    });
+  </script>
   <footer>
-    © 2026 Our School. All Rights Reserved.
+    © 2026 Saint Laurent Gaseke TSS – Rwanda. All Rights Reserved.
   </footer>
 
 </body>

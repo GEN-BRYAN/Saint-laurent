@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<style>
+.box{
+       background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            color: antiquewhite;
+            margin: 200px;
+            margin-left: 450px;
+            margin-bottom: 20px;
+        
+}
+.box:hover{
+    transition: 2.5s;
+    transform: scale(1.1);
+    color: black;
+}
+button{
+    
+            background-color: #fff;
+            color: #667eea;
+            border: none;
+            padding: 15px 30px;
+            margin: 10px;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100px;
+        
+}
+label{
+    font-size: 20px;
+}
+button:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+   background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+input{
+                color: #667eea;
+            border: none;
+            padding: 15px 30px;
+            margin: 10px;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 300px;
+}
+</style>
+<body>
+    <div class="box">
+    <label for="Username">Username:</label><br>
+    <input type="text" placeholder="Enter your username" required><br>
+    <label for="password">Password:</label><br>
+    <input type="text" placeholder="Enter your password " required><br>
+    <button onclick="login">Login</button>
+
+    </div>
+</body>
+</html>
